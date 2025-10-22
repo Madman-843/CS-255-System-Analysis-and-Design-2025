@@ -1,1 +1,5 @@
-# CS-255-System-Analysis-and-Design-2025
+The DriverPass project was designed for a client who wanted a system to help users prepare for their driving tests. The system needed to include features like scheduling practice tests, accessing study materials, and tracking progress. I was responsible for gathering business requirements and translating them into a system design that met the client’s needs.
+One thing I did particularly well was clearly identifying and documenting the functional and non-functional requirements. This helped guide the design process and ensured alignment with the client’s expectations.
+If I could revise one part of my work, I would improve the use case diagrams in the system design document. I would make them more detailed and ensure they cover edge cases to better reflect real-world usage.
+I interpreted the user’s needs by conducting stakeholder interviews and analyzing their goals. These insights were then translated into system features and workflows. Considering user needs is critical in system design because it ensures the final product is usable, relevant, and effective.
+My approach to designing software involves iterative development, user feedback, and modeling techniques like UML. In the future, I plan to use more prototyping and agile methodologies to refine system designs based on continuous input.
